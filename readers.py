@@ -105,7 +105,7 @@ class TCRLParser:
                             time=track_fields[0],
                             lat=int(track_fields[1]),
                             lon=int(track_fields[2]),
-                            stream_func=int(track_fields[3]),
+                            stream_func=-int(track_fields[3]),
                             vorticity=int(track_fields[4]),
                             velocity=int(track_fields[5])
                         )
@@ -229,7 +229,7 @@ class TCRLParserR1(TCRLParser):
                             time=track_fields[0],
                             lat=int(track_fields[1]),
                             lon=int(track_fields[2]),
-                            stream_func=int(track_fields[3]),
+                            stream_func=-int(track_fields[3]),
                             vorticity=int(track_fields[4]),
                             velocity=int(track_fields[5]),
                             transition_flag=int(track_fields[6])
