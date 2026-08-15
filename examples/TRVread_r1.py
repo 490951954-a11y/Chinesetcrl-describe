@@ -36,7 +36,7 @@ TrackData = namedtuple('TrackData', [
     'time',           # Timestamp (YYYYMMDDHH)
     'lat',            # Latitude (0.1°N)
     'lon',            # Longitude (0.1°E)
-    'stream_func',    # 850hPa stream function (10⁴m²/s)
+    'stream_func',    # 850hPa stream function (-10⁴m²/s)
     'vorticity',      # 850hPa vorticity (10⁻⁵s⁻¹)
     'velocity',       # 850hPa velocity (0.1m/s)
     'transition_flag' # 1 = extratropical transition, 0 = not transitioned
@@ -119,7 +119,7 @@ class TCRLParser:
                             time=track_fields[0],
                             lat=int(track_fields[1]),
                             lon=int(track_fields[2]),
-                            stream_func=int(track_fields[3]),
+                            stream_func=-int(track_fields[3]),
                             vorticity=int(track_fields[4]),
                             velocity=int(track_fields[5]),
                             transition_flag=int(track_fields[6])  # 变性标志
